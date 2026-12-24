@@ -1,0 +1,18 @@
+# Dataset files
+True.csv
+Fake.csv
+
+# Trained model
+fake_news_model.pkl
+*.pkl
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+.venv/
+
+# Environment files
+.env
