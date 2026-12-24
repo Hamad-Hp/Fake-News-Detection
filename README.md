@@ -56,7 +56,7 @@ Installation
 Clone the repository:
 
 bash
-git clone https://github.com//Fake-News-Detection-System.git
+git clone https://github.com/Hamad-Hp/Fake-News-Detection-System.git
 
 
 Navigate to the project directory:
